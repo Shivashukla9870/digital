@@ -1,0 +1,43 @@
+/* Mobile First Approach */
+@media (max-width: 768px) {
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-header {
+        display: block;
+    }
+
+    .bottom-nav {
+        display: flex;
+    }
+
+    main {
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
+}
+
+/* Tablet and Desktop */
+@media (min-width: 769px) {
+    .mobile-header,
+    .bottom-nav {
+        display: none;
+    }
+
+    .desktop-nav {
+        display: flex;
+    }
+
+    main {
+        margin-top: 0;
+    }
+
+    /* Grid Layout for Products */
+    .products-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 2rem;
+        padding: 2rem;
+    }
+}

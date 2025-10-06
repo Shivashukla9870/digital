@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Digital Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body data-theme="light">
+    <div class="admin-layout">
+        <!-- Admin Sidebar -->
+        <aside class="admin-sidebar">
+            <div class="admin-sidebar-header">
+                <h2>Admin Panel</h2>
+            </div>
+            <nav class="admin-nav">
+                <a href="#dashboard" class="admin-nav-item active">
+                    <span class="material-icons">dashboard</span>
+                    Dashboard
+                </a>
+                <a href="#products" class="admin-nav-item">
+                    <span class="material-icons">inventory_2</span>
+                    Products
+                </a>
+                <a href="#orders" class="admin-nav-item">
+                    <span class="material-icons">shopping_cart</span>
+                    Orders
+                </a>
+                <a href="#users" class="admin-nav-item">
+                    <span class="material-icons">group</span>
+                    Users
+                </a>
+                <a href="#settings" class="admin-nav-item">
+                    <span class="material-icons">settings</span>
+                    Settings
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            <header class="admin-header">
+                <div class="admin-header-title">Dashboard</div>
+                <div class="admin-header-actions">
+                    <button id="logoutBtn" class="btn-outline">
+                        <span class="material-icons">logout</span>
+                        Logout
+                    </button>
+                </div>
+            </header>
+            
+            <div class="admin-content">
+                <!-- Dashboard Stats -->
+                <div class="admin-stats-grid">
+                    <div class="admin-stat-card">
+                        <h3>Total Sales</h3>
+                        <p class="stat-value">$15,890</p>
+                    </div>
+                    <div class="admin-stat-card">
+                        <h3>Products</h3>
+                        <p class="stat-value">124</p>
+                    </div>
+                    <div class="admin-stat-card">
+                        <h3>Users</h3>
+                        <p class="stat-value">1,890</p>
+                    </div>
+                    <div class="admin-stat-card">
+                        <h3>Orders</h3>
+                        <p class="stat-value">89</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="../js/admin.js"></script>
+</body>
+</html>

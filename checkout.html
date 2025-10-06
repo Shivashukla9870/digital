@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Digital Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="checkout-container">
+        <!-- Step Progress -->
+        <div class="checkout-steps">
+            <div class="step active" data-step="1">
+                <span class="step-number">1</span>
+                <span>Review Order</span>
+            </div>
+            <div class="step" data-step="2">
+                <span class="step-number">2</span>
+                <span>Payment Method</span>
+            </div>
+            <div class="step" data-step="3">
+                <span class="step-number">3</span>
+                <span>Payment Details</span>
+            </div>
+            <div class="step" data-step="4">
+                <span class="step-number">4</span>
+                <span>Confirm</span>
+            </div>
+            <div class="step" data-step="5">
+                <span class="step-number">5</span>
+                <span>Complete</span>
+            </div>
+        </div>
+
+        <!-- Step Content -->
+        <div class="step-content">
+            <!-- Step 1: Review Order -->
+            <div class="step-panel active" data-step="1">
+                <h2>Review Your Order</h2>
+                <div class="order-summary">
+                    <div id="orderItems"></div>
+                    <div class="order-total">Total: $<span id="totalAmount">0.00</span></div>
+                </div>
+                <button class="btn btn-primary next-step">Continue to Payment</button>
+            </div>
+
+            <!-- Step 2: Choose Payment Method -->
+            <div class="step-panel" data-step="2">
+                <h2>Select Payment Method</h2>
+                <div class="payment-methods">
+                    <button class="payment-method" data-method="card">
+                        <span class="material-icons">credit_card</span>
+                        <span>Credit/Debit Card</span>
+                    </button>
+                    <button class="payment-method" data-method="upi">
+                        <span class="material-icons">qr_code_2</span>
+                        <span>UPI Payment</span>
+                    </button>
+                </div>
+                <div class="step-buttons">
+                    <button class="btn btn-outline prev-step">Back</button>
+                    <button class="btn btn-primary next-step">Continue</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Payment Details -->
+            <div class="step-panel" data-step="3">
+                <!-- Content will be loaded based on payment method -->
+            </div>
+
+            <!-- Step 4: Confirm -->
+            <div class="step-panel" data-step="4">
+                <h2>Confirm Payment</h2>
+                <div class="payment-summary"></div>
+                <div class="step-buttons">
+                    <button class="btn btn-outline prev-step">Back</button>
+                    <button class="btn btn-primary" id="confirmPayment">Confirm Payment</button>
+                </div>
+            </div>
+
+            <!-- Step 5: Complete -->
+            <div class="step-panel" data-step="5">
+                <div class="success-message">
+                    <span class="material-icons">check_circle</span>
+                    <h2>Payment Successful!</h2>
+                    <p>Your order has been confirmed.</p>
+                    <a href="index.html" class="btn btn-primary">Back to Store</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>

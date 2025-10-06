@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/animations.css">
+    <script>
+        // Check if mobile device
+        const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+        document.documentElement.setAttribute('data-platform', isMobile ? 'mobile' : 'web');
+    </script>
+</head>
+<body data-theme="system" class="fade-in">
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <div class="app-bar">
+            <button class="menu-btn">
+                <span class="material-icons">menu</span>
+            </button>
+            <h1>Digital Store</h1>
+            <div class="theme-toggle-wrapper">
+                <button class="theme-toggle" aria-label="Toggle theme">
+                    <span class="material-icons light-icon">light_mode</span>
+                    <span class="material-icons dark-icon">dark_mode</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Desktop Header -->
+    <nav class="desktop-nav">
+        <div class="logo">Digital Store</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#cart">Cart</a>
+            <a href="auth.html" class="btn-login btn-hover">Login</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Transform Your Digital Experience</h1>
+                    <p class="hero-subtitle">Premium digital products for creators, developers, and businesses</p>
+                    <div class="cta-buttons">
+                        <a href="#products" class="btn btn-primary btn-hover">
+                            <span class="material-icons">shopping_bag</span>
+                            Explore Products
+                        </a>
+                        <a href="#contact" class="btn btn-secondary btn-hover">
+                            <span class="material-icons">support_agent</span>
+                            Get Support
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Section -->
+            <div class="services">
+                <h2 class="section-title">Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <span class="material-icons service-icon">code</span>
+                        <h3>Software Solutions</h3>
+                        <p>Premium tools and applications for developers and creators</p>
+                    </div>
+                    <div class="service-card">
+                        <span class="material-icons service-icon">menu_book</span>
+                        <h3>Digital Resources</h3>
+                        <p>eBooks, guides, and learning materials for professionals</p>
+                    </div>
+                    <div class="service-card">
+                        <span class="material-icons service-icon">brush</span>
+                        <h3>Templates & Themes</h3>
+                        <p>Ready-to-use designs for websites and applications</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <div class="features">
+                <h2 class="section-title">Why Choose Us</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span class="material-icons">verified</span>
+                        <h4>Quality Assured</h4>
+                        <p>All products vetted for highest quality</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="material-icons">support</span>
+                        <h4>24/7 Support</h4>
+                        <p>Round-the-clock customer assistance</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="material-icons">update</span>
+                        <h4>Regular Updates</h4>
+                        <p>Continuous improvements and updates</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="material-icons">security</span>
+                        <h4>Secure Payment</h4>
+                        <p>Safe and encrypted transactions</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="stats">
+                <div class="stat-item">
+                    <h3>1000+</h3>
+                    <p>Products</p>
+                </div>
+                <div class="stat-item">
+                    <h3>50K+</h3>
+                    <p>Customers</p>
+                </div>
+                <div class="stat-item">
+                    <h3>99%</h3>
+                    <p>Satisfaction</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="section">
+            <div class="section-header">
+                <h2>Our Products</h2>
+                <div class="filter-buttons">
+                    <button class="btn btn-chip active">All</button>
+                    <button class="btn btn-chip">Software</button>
+                    <button class="btn btn-chip">eBooks</button>
+                    <button class="btn btn-chip">Templates</button>
+                </div>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/website-template.jpg" alt="Website Template">
+                    </div>
+                    <div class="product-content">
+                        <h3>Professional Website Template</h3>
+                        <p class="product-description">Modern, responsive website template for businesses</p>
+                        <div class="product-price">$49.99</div>
+                        <div class="cart-controls">
+                            <div class="quantity-controls">
+                                <button class="btn btn-icon decrease-qty">
+                                    <span class="material-icons">remove</span>
+                                </button>
+                                <span class="quantity">1</span>
+                                <button class="btn btn-icon increase-qty">
+                                    <span class="material-icons">add</span>
+                                </button>
+                            </div>
+                            <button class="btn btn-primary add-to-cart" data-id="1">
+                                <span class="material-icons">add_shopping_cart</span>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/ebook-dev.jpg" alt="Development eBook">
+                    </div>
+                    <div class="product-content">
+                        <h3>Advanced Web Development</h3>
+                        <p class="product-description">Comprehensive guide to modern web technologies</p>
+                        <div class="product-price">$34.99</div>
+                        <div class="cart-controls">
+                            <div class="quantity-controls">
+                                <button class="btn btn-icon decrease-qty">
+                                    <span class="material-icons">remove</span>
+                                </button>
+                                <span class="quantity">1</span>
+                                <button class="btn btn-icon increase-qty">
+                                    <span class="material-icons">add</span>
+                                </button>
+                            </div>
+                            <button class="btn btn-primary add-to-cart" data-id="2">
+                                <span class="material-icons">add_shopping_cart</span>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/admin-dashboard.jpg" alt="Admin Dashboard">
+                    </div>
+                    <div class="product-content">
+                        <h3>Admin Dashboard Template</h3>
+                        <p class="product-description">Modern admin panel with dark/light themes</p>
+                        <div class="product-price">$59.99</div>
+                        <div class="cart-controls">
+                            <div class="quantity-controls">
+                                <button class="btn btn-icon decrease-qty">
+                                    <span class="material-icons">remove</span>
+                                </button>
+                                <span class="quantity">1</span>
+                                <button class="btn btn-icon increase-qty">
+                                    <span class="material-icons">add</span>
+                                </button>
+                            </div>
+                            <button class="btn btn-primary add-to-cart" data-id="3">
+                                <span class="material-icons">add_shopping_cart</span>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Section -->
+        <section id="cart" class="section">
+            <div class="section-header">
+                <h2>Shopping Cart</h2>
+                <div class="cart-actions">
+                    <button class="btn btn-outline btn-hover clear-cart">
+                        <span class="material-icons">delete</span>
+                        Clear Cart
+                    </button>
+                    <button class="btn btn-primary btn-hover" id="proceedCheckout">
+                        <span class="material-icons">shopping_cart_checkout</span>
+                        Checkout (<span class="cart-total">$0.00</span>)
+                    </button>
+                </div>
+            </div>
+            
+            <div class="cart-items">
+                <!-- Cart items will be dynamically added here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="#home" class="nav-item active">
+            <span class="material-icons">home</span>
+            <span>Home</span>
+        </a>
+        <a href="#products" class="nav-item">
+            <span class="material-icons">grid_view</span>
+            <span>Products</span>
+        </a>
+        <a href="#cart" class="nav-item">
+            <span class="material-icons">shopping_cart</span>
+            <span>Cart</span>
+        </a>
+        <a href="#profile" class="nav-item">
+            <span class="material-icons">person</span>
+            <span>Profile</span>
+        </a>
+    </nav>
+
+    <!-- Purchase Modal -->
+    <div class="modal-backdrop" id="purchaseModal">
+        <div class="purchase-modal">
+            <div class="modal-header">
+                <h3>Complete Purchase</h3>
+                <span class="material-icons modal-close">close</span>
+            </div>
+            <div class="purchase-details">
+                <h4 class="product-title"></h4>
+                <p class="product-description"></p>
+                <div class="purchase-total"></div>
+            </div>
+            <div class="form-group">
+                <label for="cardNumber">Card Number</label>
+                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456">
+            </div>
+            <div class="form-group">
+                <label for="cardExpiry">Expiry Date</label>
+                <input type="text" id="cardExpiry" placeholder="MM/YY">
+            </div>
+            <div class="form-group">
+                <label for="cardCVC">CVC</label>
+                <input type="text" id="cardCVC" placeholder="123">
+            </div>
+            <button class="btn btn-primary btn-block" id="confirmPurchase">
+                Confirm Purchase
+            </button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
+            </div>
+            <div class="form-group">
+                <label for="cardNumber">Card Number</label>
+                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456">
+            </div>
+            <div class="form-group">
+                <label for="cardExpiry">Expiry Date</label>
+                <input type="text" id="cardExpiry" placeholder="MM/YY">
+            </div>
+            <div class="form-group">
+                <label for="cardCVC">CVC</label>
+                <input type="text" id="cardCVC" placeholder="123">
+            </div>
+            <button class="btn btn-primary btn-block" id="confirmPurchase">
+                Confirm Purchase
+            </button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
+                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456">
+            </div>
+            <div class="form-group">
+                <label for="cardExpiry">Expiry Date</label>
+                <input type="text" id="cardExpiry" placeholder="MM/YY">
+            </div>
+            <div class="form-group">
+                <label for="cardCVC">CVC</label>
+                <input type="text" id="cardCVC" placeholder="123">
+            </div>
+            <button class="btn btn-primary btn-block" id="confirmPurchase">
+                Confirm Purchase
+            </button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
